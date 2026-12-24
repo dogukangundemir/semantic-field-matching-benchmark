@@ -24,12 +24,15 @@ F1 on 200 test pairs, with 95 percent intervals. The run took 50 seconds on an I
 
 ## Method
 1. **Data.** A hand-written catalogue holds 60 properties of six components. In each seeded pair, the second
-   model keeps 6 of 8 properties, each with a synonym, abbreviation, German term or other unit.
+   model keeps 6 of 8 properties, each with a synonym, abbreviation, German term or other unit. The description is always paraphrased, or
+   translated for German terms.
 2. **Matching.** *Name only* compares normalised strings. *Embedding* compares name, description and unit
    as one text. *Filter and embedding* first removes other data types and physical dimensions.
 3. **Threshold.** Below it, a method answers "no match". It is selected by F1 on 100 development pairs,
-   whose components never occur in the test pairs.
-4. **Metrics.** Intervals resample whole properties. "All" also counts answers for dropped properties.
+   whose components never occur in the test pairs. Selected values: 0.375 for names, 0.423 for the
+   embedding and -0.018 for filter and embedding. The last one rejects almost nothing, so its "no match"
+   answers come from the filter.
+4. **Metrics.** Intervals resample whole properties, with the threshold held fixed. "All" also counts answers for dropped properties.
 
 ## Reproduce
 Only the installation and the download need a network. The tests do not need the model.

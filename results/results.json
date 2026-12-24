@@ -1,0 +1,166 @@
+{
+  "settings": {
+    "data": "synthetic",
+    "seed": 2026,
+    "development_pairs": 100,
+    "test_pairs": 200
+  },
+  "methods": {
+    "Name only": {
+      "threshold": 0.375,
+      "groups": {
+        "synonym": {
+          "precision": 0.2464,
+          "recall": 0.152,
+          "f1": 0.1881,
+          "f1_interval": [
+            0.0453,
+            0.3339
+          ]
+        },
+        "abbreviation": {
+          "precision": 0.0119,
+          "recall": 0.0068,
+          "f1": 0.0086,
+          "f1_interval": [
+            0.0,
+            0.0272
+          ]
+        },
+        "german": {
+          "precision": 0.3393,
+          "recall": 0.231,
+          "f1": 0.2749,
+          "f1_interval": [
+            0.156,
+            0.4022
+          ]
+        },
+        "unit": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "f1_interval": [
+            1.0,
+            1.0
+          ]
+        },
+        "all": {
+          "precision": 0.3336,
+          "recall": 0.3025,
+          "f1": 0.3173,
+          "f1_interval": [
+            0.2628,
+            0.3739
+          ]
+        }
+      },
+      "recall_without_threshold": 0.3675,
+      "dropped_correctly_rejected": 0.37
+    },
+    "Embedding": {
+      "threshold": 0.4226,
+      "groups": {
+        "synonym": {
+          "precision": 0.8089,
+          "recall": 0.7427,
+          "f1": 0.7744,
+          "f1_interval": [
+            0.6667,
+            0.8653
+          ]
+        },
+        "abbreviation": {
+          "precision": 0.6054,
+          "recall": 0.4561,
+          "f1": 0.5202,
+          "f1_interval": [
+            0.3926,
+            0.6391
+          ]
+        },
+        "german": {
+          "precision": 0.2415,
+          "recall": 0.152,
+          "f1": 0.1866,
+          "f1_interval": [
+            0.0837,
+            0.3043
+          ]
+        },
+        "unit": {
+          "precision": 0.9871,
+          "recall": 0.9871,
+          "f1": 0.9871,
+          "f1_interval": [
+            0.9659,
+            1.0
+          ]
+        },
+        "all": {
+          "precision": 0.5497,
+          "recall": 0.5575,
+          "f1": 0.5536,
+          "f1_interval": [
+            0.493,
+            0.6128
+          ]
+        }
+      },
+      "recall_without_threshold": 0.6317,
+      "dropped_correctly_rejected": 0.4
+    },
+    "Filter and embedding": {
+      "threshold": -0.018,
+      "groups": {
+        "synonym": {
+          "precision": 0.9357,
+          "recall": 0.9357,
+          "f1": 0.9357,
+          "f1_interval": [
+            0.8902,
+            0.9724
+          ]
+        },
+        "abbreviation": {
+          "precision": 0.848,
+          "recall": 0.848,
+          "f1": 0.848,
+          "f1_interval": [
+            0.768,
+            0.9184
+          ]
+        },
+        "german": {
+          "precision": 0.7089,
+          "recall": 0.6809,
+          "f1": 0.6946,
+          "f1_interval": [
+            0.5835,
+            0.795
+          ]
+        },
+        "unit": {
+          "precision": 0.9871,
+          "recall": 0.9871,
+          "f1": 0.9871,
+          "f1_interval": [
+            0.9659,
+            1.0
+          ]
+        },
+        "all": {
+          "precision": 0.7638,
+          "recall": 0.8542,
+          "f1": 0.8065,
+          "f1_interval": [
+            0.752,
+            0.8599
+          ]
+        }
+      },
+      "recall_without_threshold": 0.865,
+      "dropped_correctly_rejected": 0.6125
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "data": "synthetic",
+  "split": "test",
+  "component": "motor spindle",
+  "source": [
+    {
+      "name": "tool interface",
+      "description": "Standard of the taper that holds the tool",
+      "data_type": "string",
+      "unit": ""
+    },
+    {
+      "name": "rated current",
+      "description": "Electric current drawn at rated power",
+      "data_type": "number",
+      "unit": "A"
+    },
+    {
+      "name": "number of pole pairs",
+      "description": "Number of magnetic pole pairs of the motor",
+      "data_type": "integer",
+      "unit": ""
+    },
+    {
+      "name": "rated spindle power",
+      "description": "Mechanical power of the spindle in continuous operation",
+      "data_type": "number",
+      "unit": "kW"
+    },
+    {
+      "name": "internal coolant supply",
+      "description": "States whether coolant flows through the spindle to the tool",
+      "data_type": "boolean",
+      "unit": ""
+    },
+    {
+      "name": "maximum spindle speed",
+      "description": "Largest rotational speed the spindle may reach",
+      "data_type": "number",
+      "unit": "1/min"
+    },
+    {
+      "name": "rated spindle torque",
+      "description": "Torque of the spindle in continuous operation",
+      "data_type": "number",
+      "unit": "N m"
+    },
+    {
+      "name": "rated spindle speed",
+      "description": "Rotational speed at which the spindle delivers rated power",
+      "data_type": "number",
+      "unit": "1/min"
+    }
+  ],
+  "target": [
+    {
+      "name": "WZS",
+      "description": "Designation of the clamping geometry at the front end",
+      "data_type": "string",
+      "unit": ""
+    },
+    {
+      "name": "n_N",
+      "description": "Revolutions of the tool shaft at the design point",
+      "data_type": "number",
+      "unit": "1/min"
+    },
+    {
+      "name": "maximum spindle speed",
+      "description": "Upper limit of revolutions for the tool shaft",
+      "data_type": "number",
+      "unit": "1/s"
+    },
+    {
+      "name": "nominal amperage",
+      "description": "Supply load of the winding at the design point",
+      "data_type": "number",
+      "unit": "A"
+    },
+    {
+      "name": "Nennleistung der Spindel",
+      "description": "Mechanische Leistung der Spindel im Dauerbetrieb",
+      "data_type": "number",
+      "unit": "kW"
+    },
+    {
+      "name": "Nenndrehmoment der Spindel",
+      "description": "Drehmoment der Spindel im Dauerbetrieb",
+      "data_type": "number",
+      "unit": "N m"
+    }
+  ],
+  "gold": [
+    0,
+    3,
+    null,
+    4,
+    null,
+    2,
+    5,
+    1
+  ],
+  "kinds": [
+    "abbreviation",
+    "synonym",
+    "dropped",
+    "german",
+    "dropped",
+    "unit",
+    "german",
+    "abbreviation"
+  ]
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "semantic-field-matching-benchmark"
+version = "1.0.0"
+description = "Comparison of three methods for matching properties between technical descriptions"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+authors = [{ name = "A. Doğukan Gündemir" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "sentence-transformers>=3.0",
+    "torch>=2.3",
+    "transformers>=4.41",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+    "scikit-learn>=1.4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/semantic_field_matching"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
